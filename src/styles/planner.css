@@ -1,0 +1,8 @@
+body{margin:0;background:#fff}
+a{color:#3535ff}a:hover{color:#101010}
+.d{font-family:'Be Vietnam Pro',sans-serif;letter-spacing:-.045em}
+.lk{color:#101010;text-decoration:none}.lk:hover{color:#3535ff}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}.t th,.t td{padding:9px 12px;border-bottom:1px solid #e6e4f5}
+.bar{display:none}
+button,input{font-family:inherit}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #101010;outline-offset:2px}
+@media (max-width:760px){.bar{display:flex}.end{padding-bottom:120px!important}}

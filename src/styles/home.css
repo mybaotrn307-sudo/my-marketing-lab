@@ -1,0 +1,15 @@
+body{margin:0;background:#fff}
+a{color:#3535ff}a:hover{color:#101010}
+.w{max-width:1440px;margin:0 auto;padding-left:32px;padding-right:32px;box-sizing:border-box}
+.d{font-family:'Be Vietnam Pro',sans-serif;letter-spacing:-.045em}
+.h2{margin:0;font-family:'Be Vietnam Pro',sans-serif;font-weight:800;font-size:clamp(30px,3vw,40px);line-height:1.16;letter-spacing:-.045em;text-wrap:balance}
+.lk{color:#101010;text-decoration:none}.lk:hover{color:#3535ff}
+.pill{min-height:46px;padding:0 24px;border-radius:23px;border:2px solid #101010;font:700 16px 'Be Vietnam Pro',sans-serif;cursor:pointer;white-space:nowrap}
+.pill:hover{box-shadow:inset 0 0 0 99px rgba(53,53,255,.14)}
+.demo{display:flex;align-items:flex-end}.face{flex:0 0 340px;margin:0 0 -27px -64px}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}.t th,.t td{padding:7px 8px;border-bottom:1px solid #e6e4f5}
+.tab{display:none}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+button,input,select{font-family:inherit}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #101010;outline-offset:2px}
+@media (max-width:1360px){.menu{order:3;flex-basis:100%}}
+@media (min-width:1080px) and (max-width:1360px){.demo{flex-basis:600px!important}.htext{flex-basis:360px!important}.face{flex-basis:230px;margin:0 0 -18px -44px}.face img{width:230px!important;height:283px!important}.scr{zoom:.8}}
+@media (max-width:760px){.w{padding-left:16px;padding-right:16px}.demo{flex-direction:column;align-items:stretch}.face{order:-1;flex:none;width:340px;margin:0 0 -26px -96px}.tab{display:grid}.scroll{flex-wrap:nowrap!important;overflow-x:auto}.ev{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pc{padding:12px!important}.pt{padding:12px 8px 8px!important}.buys{width:100%}.buy{flex:1;padding:0 8px!important}.foot{padding-bottom:110px!important}.menu{order:3;overflow-x:auto;flex-wrap:nowrap!important}.menu,.scroll,.hs{scrollbar-width:none}.logo{font-size:19px!important;gap:6px!important}.logo svg{width:22px;height:22px}.hero{padding:26px 20px 32px!important}.sq{top:330px!important}.hs{display:flex!important;overflow-x:auto;margin:0 -16px;padding:0 16px}.hs>*{flex:0 0 200px}.tile{min-height:130px!important}.day{min-height:52px!important;padding:5px!important}.sec{padding-top:56px!important}.lun{font-size:11px!important}.day>span{flex-direction:column}.wish{display:none!important}.hd{gap:4px 6px!important}.foot a{padding:10px 0!important}.cartb{padding:0 14px!important;margin-left:0!important}.dn{font-size:15px!important}}
